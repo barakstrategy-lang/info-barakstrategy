@@ -261,3 +261,4 @@ html.a-still .clients{overflow-x:auto}
 html.a-contrast .clients{background:#fff!important;color:#000!important}
 html.a-contrast .clients h2,html.a-contrast .track span{color:#000!important}
 html.a-contrast .clients img{filter:none}
+.hero .photo svg{width:100%;height:auto;display:block;border-radius:22px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
